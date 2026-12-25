@@ -1,2 +1,5 @@
 # phamvinhanh.github.io
-App policy and support pages
+
+Privacy policy and support pages for apps.
+
+- Paddy Patrol: https://phamvinhanh.github.io/paddypatrol/privacy.html
